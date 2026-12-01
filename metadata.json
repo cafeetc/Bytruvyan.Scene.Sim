@@ -1,0 +1,6 @@
+{
+  "name": "Bytruvyus / Saloon Stage — Performance 0.1",
+  "description": "Interactive 41-joint forward kinematics puppet rig, Boolean control algebra, and Saloon Stage frame-by-frame performance studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
